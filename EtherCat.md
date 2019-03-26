@@ -17,7 +17,8 @@ EtherCat protokolü çok yüksek performanslı, gerçek zamanlı çalışabilen 
 * Yazılımsal olarak tanımlanan master ile gerçek zamanlı uygulamalar gerçekleştirebilme imkanı
 ### EtherCat Protokolü Dezavantajları:
 * EtherCat Slave cihazları tasarım ve geliştirmeleri maliyetleri
-* Cihaz sayısı arttıkça performans düşümü
+* Cihaz sayısı arttıkça performans düşüşü
+> Cihaz sayısı artışıyla orantılı olarak artan hız düşümü Profinet IRT protokolü ile ortadan kaldırılabilir. 
 ### EtherCat Protokolü Kritik Unsurları
 EtherCat Protokolünün kullanımı için gerekli olan sistemler master ve slave cihazlardır. Master cihaz herhangi bir ethernet çıkışı olan bir bilgisayar olabilirken aynı zamanda gömülü bir endüstriyel bilgisayar da olabilir. Kullanılacak olan master cihaz sistem gereksinimlerine göre belirlenmelidir.  
 
@@ -33,3 +34,19 @@ Piyasada yaygın olarak kullanılan sistemlerin başında [Beckhoff](https://bec
 Diğer bir çözüm kaynağı olan [Esmacat](https://esmacat.com/) firması ise geliştirdiği master cihazlar üzerinde Linux tabanlı ubuntu işletim sistemlerini kullanmaktadır. Aynı zamanda firmanın slave cihazlar içinde çözümleri mevcuttur. Esmacat firması yazılım çözümleri için sistemlerinde Robot Operating System (ROS) kütüphanesinin kullanılmasını önermektedir. Kütüphane C++ ve Python dillerinde kullanabilme imkanı sunmaktadır. 
 
 Yukarda bahsedilen firmalar haricinde EtherCat sistemi için çözüm sunan farklı firmalar bulunmaktadır. Kullanılacak sistemin detaylarına ve firma tarafından istenilenlere göre farklı sistemler de kullanılabilir. İhtiyaçların karşılanması durumuna ve maliyet hesaplamalarına göre bu seçimler göz önünde bulundurulabilir. 
+
+## Kodlama Planı
+* Öncelikli olarak gereksinim analizi yapılır ve sistem gereksinimlerine karar verilir.
+* Belirlenene gereksinimlere göre yazılımın yeteneklerine karar verilir.
+* Flow chart diyagramı oluşturulur. 
+* Kullanılacak olan ortama ve dillere karar verilir.
+* Yazılım projesi küçük parçalara ayrılır. Eğer ekip çalışması yapılacak ise yazılımcıların yeteneklerine göre iş dağılımı yapılır ve iş parçacıkları yazılımcılara aktarılır.
+* Zaman çizelgesi oluşturulur.
+* Daha sonra iş parçacıkları birleştirilir.
+* Proje test edilir. Test aşamasında bulunan buglar giderilir.
+* Reselase versiyon kullanıcıya sunulur.
+#### Referanslar
+1. https://www.ethercat.org
+2. https://polen.itu.edu.tr/bitstream/11527/5290/1/10880.pdf
+3. https://esmacat.com/
+4. https://beckhoff.com.tr/
