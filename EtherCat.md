@@ -1,3 +1,9 @@
+---
+Mustafa Furkan ÖZKAN | <m.furkanozkan06@gmail.com>
+***
+
+26.03.2019
+---
 # EtherCat 
 Bu dökümanda EtherCat protokolü hakkında bilgiler yer almaktadır. Şirket bünyesinde yeni bir proje için kullanılması planlanan EtherCat protokolü avantajları, dezavantajları, kritik unsurları ve piyasadaki firmaların çözümlerine dair bilgilere yer verilmiştir. 
 ## EtherCat Protokolü Nedir?
@@ -29,4 +35,4 @@ Piyasada yaygın olarak kullanılan sistemlerin başında [Beckhoff](https://bec
 
 Diğer bir çözüm kaynağı olan [Esmacat](https://esmacat.com/) firması ise geliştirdiği master cihazlar üzerinde Linux tabanlı ubuntu işletim sistemlerini kullanmaktadır. Aynı zamanda firmanın slave cihazlar içinde çözümleri mevcuttur. Esmacat firması yazılım çözümleri için sistemlerinde Robot Operating System (ROS) kütüphanesinin kullanılmasını önermektedir. Kütüphane C++ ve Python dillerinde kullanabilme imkanı sunmaktadır. 
 
-Yukarda bahsedilen firmalar haricinde EtherCat sistemi için çözüm sunan farklı firmalar bulunmaktadır. Kullanılacak sistemin detaylarına ve firma tarafından istenilenlere göre farklı sistemler de kullanılabilir. İhtiyaçların karşılanması üzerine ve maliyet hesaplamalarına göre bu seçimler göz önünde bulundurulabilir. 
+Yukarda bahsedilen firmalar haricinde EtherCat sistemi için çözüm sunan farklı firmalar bulunmaktadır. Kullanılacak sistemin detaylarına ve firma tarafından istenilenlere göre farklı sistemler de kullanılabilir. İhtiyaçların karşılanması durumuna ve maliyet hesaplamalarına göre bu seçimler göz önünde bulundurulabilir. 
