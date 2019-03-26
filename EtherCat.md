@@ -1,5 +1,5 @@
-# EtherCat Protokolü 
-Bu dökümanda ethercat protokolü hakkında bilgiler yer almaktadır. Şirket bünyesinde yeni bir proje için kullanılması planlanan ethercat protokolü avantajları, dezavantajları, kritik unsurları ve çözümlerine dair bilgilere yer verilmiştir. 
+# EtherCat 
+Bu dökümanda EtherCat protokolü hakkında bilgiler yer almaktadır. Şirket bünyesinde yeni bir proje için kullanılması planlanan EtherCat protokolü avantajları, dezavantajları, kritik unsurları ve çözümlerine dair bilgilere yer verilmiştir. 
 ## EtherCat Protokolü Nedir?
 EtherCat protokolü çok yüksek performanslı, gerçek zamanlı çalışabilen ve genellikle çok sayıda sürücünün senkronize edilmesi gereken hareket uygulamalarıında kullanılan ethernet tabanlı iletişim protokolüdür. Bir adet master ve uygulamanın genişliğine göre birçok slave cihaz ile birlikte çalışabilir. Ethernet özelliği olan herhangi bir PC donanımı master cihaz olarak kullanılabilmektedir. Aynı zamanda slave cihazlarda olduğu gibi master cihaz için firmalar tarafından geliştirilen özel çözümler bulunmaktadır. EtherCat Slave cihazları, EtherCat ağına erişebilmek için EtherCat ASIC (application specific integrated circuit) kullanmalıdır. Sistemde hat, ağaç ya da yıldız topoloji kullanılabilir.
 ### EtherCat Protokolü Avantajları:
