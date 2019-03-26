@@ -48,6 +48,6 @@ Yukarda bahsedilen firmalar haricinde EtherCat sistemi için çözüm sunan fark
 #### Referanslar
 1. https://www.ethercat.org
 2. https://polen.itu.edu.tr/bitstream/11527/5290/1/10880.pdf
-3. https://esmacat.com/
-4. https://beckhoff.com.tr/
+3. https://beckhoff.com.tr/
+4. https://esmacat.com/
 5. https://www.ethercat.org/pdf/english/ETFA_2008_EtherCAT_vs_PROFINET_IRT.pdf
