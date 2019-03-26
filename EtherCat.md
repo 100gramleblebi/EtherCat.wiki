@@ -2,6 +2,7 @@
 Bu dökümanda EtherCat protokolü hakkında bilgiler yer almaktadır. Şirket bünyesinde yeni bir proje için kullanılması planlanan EtherCat protokolü avantajları, dezavantajları, kritik unsurları ve çözümlerine dair bilgilere yer verilmiştir. 
 ## EtherCat Protokolü Nedir?
 EtherCat protokolü çok yüksek performanslı, gerçek zamanlı çalışabilen ve genellikle çok sayıda sürücünün senkronize edilmesi gereken hareket uygulamalarıında kullanılan ethernet tabanlı iletişim protokolüdür. Bir adet master ve uygulamanın genişliğine göre birçok slave cihaz ile birlikte çalışabilir. Ethernet özelliği olan herhangi bir PC donanımı master cihaz olarak kullanılabilmektedir. Aynı zamanda slave cihazlarda olduğu gibi master cihaz için firmalar tarafından geliştirilen özel çözümler bulunmaktadır. EtherCat Slave cihazları, EtherCat ağına erişebilmek için EtherCat ASIC (application specific integrated circuit) kullanmalıdır. Sistemde hat, ağaç ya da yıldız topoloji kullanılabilir.
+
 ### EtherCat Protokolü Avantajları:
 * Yüksek hız ve performans
 * Basit yapı
@@ -18,6 +19,8 @@ EtherCat protokolü çok yüksek performanslı, gerçek zamanlı çalışabilen 
 EtherCat Protokolünün kullanımı için gerekli olan sistemler master ve slave cihazlardır. Master cihaz herhangi bir ethernet çıkışı olan bir bilgisayar olabilirken aynı zamanda gömülü bir endüstriyel bilgisayar da olabilir. Kullanılacak olan master cihaz sistem gereksinimlerine göre belirlenmelidir.  
 
 EtherCat protokolünden slave cihazların kullanılabilmesi için donanımsal olarak EtherCat ASIC kullanılmalıdır. Bu teknoloji için hazır çözümler üreten firmalar bulunmaktadır. 
+
+EtherCat protokolü çalışmalarında işlemler real-time (gerçek zamanlı) olarak gerçekleştirilmelidir. Bundan dolayı kullanılacak işletim sistemleri de real-time olmalıdır. Master cihazdaki işletim sistemine göre kullanılacak olan real-time yazılımı da değişiklik göstermektedir. Windows cihazlarda twincat, Linux tabanlı cihazlarda ise EtherLab yazılımları ile kullanılan işletim sistemini real-time işletim sistemi haline getirir. 
 
 ## EtherCat Protokolü Uygulamaları
 EtherCat protokolü ile uygulama ve yazılım geliştirme için firmalar tarafından geliştirilen çözümler kullanılabilir. Kullanılacak olan çözümler, tasarlanacak olan sistemin isteklerine bağlı olarak değişiklik gösterebilir. 
