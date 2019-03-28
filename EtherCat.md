@@ -44,7 +44,7 @@ Yukarda bahsedilen firmalar haricinde EtherCat sistemi için çözüm sunan fark
 * Zaman çizelgesi oluşturulur.
 * Daha sonra iş parçacıkları birleştirilir.
 * Proje test edilir. Test aşamasında bulunan buglar giderilir.
-* Reselase versiyon kullanıcıya sunulur.
+* Release versiyon kullanıcıya sunulur.
 #### Referanslar
 1. https://www.ethercat.org
 2. https://polen.itu.edu.tr/bitstream/11527/5290/1/10880.pdf
